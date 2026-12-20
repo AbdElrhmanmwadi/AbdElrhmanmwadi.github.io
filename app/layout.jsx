@@ -15,7 +15,7 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
   title: `${site.name} — AI Engineer Portfolio`,
   description:
-    "AI Engineer & Computer Engineering student specializing in LLMs, RAG systems, LangChain / LangGraph multi-agent workflows, and real-time Voice AI.",
+    "AI Engineer & Computer Systems Engineer specializing in LLMs, RAG systems, LangChain / LangGraph multi-agent workflows, and real-time Voice AI.",
   keywords: [
     "AI Engineer",
     "LLM",

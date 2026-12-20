@@ -37,7 +37,7 @@ export default function About() {
               <p>
                 I&apos;m a{" "}
                 <span className="font-semibold text-slate-900 dark:text-white">
-                  Computer Engineering student
+                  Computer Systems Engineer
                 </span>{" "}
                 and AI Engineer driven by a deep passion for building
                 intelligent systems that actually ship. My focus is on{" "}

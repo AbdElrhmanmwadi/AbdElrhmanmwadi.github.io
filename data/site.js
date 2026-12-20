@@ -3,7 +3,7 @@
 
 export const site = {
   name: "Abd Elrahman Wadi",
-  title: "AI Engineer | Computer Engineering Student",
+  title: "AI Engineer | Computer Systems Engineer",
   tagline:
     "I build AI agents, LLM-powered applications, and real-time Voice AI systems — turning research-grade ideas into production-ready products.",
   email: "abdelrhman.m.wadi@gmail.com",
